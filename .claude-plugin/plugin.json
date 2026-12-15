@@ -1,0 +1,10 @@
+{
+  "name": "gabriel",
+  "description": "Design engineering skills by Gabriel Obholz for building interfaces that feel crafted.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gabriel Obholz"
+  },
+  "repository": "https://github.com/gabrielobholz/skills",
+  "keywords": ["design", "design-engineering", "ui", "motion", "interfaces"]
+}

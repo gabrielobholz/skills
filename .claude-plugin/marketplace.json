@@ -1,0 +1,14 @@
+{
+  "name": "gabrielobholz",
+  "description": "Gabriel Obholz's agent skills for design engineering.",
+  "owner": {
+    "name": "Gabriel Obholz"
+  },
+  "plugins": [
+    {
+      "name": "gabriel",
+      "source": "./",
+      "description": "Design engineering skills by Gabriel Obholz for building interfaces that feel crafted."
+    }
+  ]
+}
